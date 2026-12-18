@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#10131b">
+<title>EMMYNOVA DIGITAL HUB | Agency OS</title>
+<style>
+:root{--bg:#0b0e14;--panel:#131925;--panel2:#192231;--line:#263246;--text:#eef3fb;--muted:#93a1b5;--accent:#b7f36b;--blue:#77a8ff;--danger:#ff8585}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 80% -10%,#26334d 0,transparent 32%),var(--bg);color:var(--text);font:15px/1.5 Inter,system-ui,-apple-system,Segoe UI,sans-serif}
+button,input,select,textarea{font:inherit}button{cursor:pointer}.shell{display:flex;min-height:100vh}.sidebar{width:245px;padding:25px 16px;border-right:1px solid var(--line);background:#0d121b;position:fixed;inset:0 auto 0 0;z-index:4}.brand{display:flex;gap:11px;align-items:center;padding:4px 8px 28px}.logo{width:37px;height:37px;border-radius:12px;background:linear-gradient(135deg,#ff8a55,#d54b35);display:grid;place-items:center;color:#111;font-weight:900}.brand strong{font-size:14px;letter-spacing:.04em}.brand small{display:block;color:var(--muted);font-size:11px}.navlabel{color:#66758b;font-size:10px;font-weight:800;letter-spacing:.15em;padding:14px 10px 7px}.nav button{display:flex;align-items:center;gap:12px;width:100%;border:0;background:transparent;color:#aab6c7;text-align:left;padding:12px;border-radius:10px;margin:3px 0}.nav button.active,.nav button:hover{background:#202b3b;color:#fff}.nav .ico{width:20px;text-align:center}.side-note{position:absolute;bottom:22px;left:18px;right:18px;border:1px solid var(--line);border-radius:13px;padding:13px;color:var(--muted);font-size:12px}.main{margin-left:245px;width:calc(100% - 245px);padding:28px clamp(16px,4vw,48px) 60px;max-width:1500px}.top{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:28px}.eyebrow{color:var(--accent);font-size:11px;font-weight:800;letter-spacing:.14em;text-transform:uppercase}.top h1{font-size:clamp(24px,4vw,34px);line-height:1.15;margin:5px 0}.sub{color:var(--muted);margin:6px 0 0}.badge{border:1px solid #3d5230;background:#18251a;color:var(--accent);padding:8px 12px;border-radius:30px;font-size:12px;white-space:nowrap}.grid{display:grid;gap:16px}.stats{grid-template-columns:repeat(4,minmax(0,1fr));margin:22px 0}.card{background:linear-gradient(145deg,#161f2d,#111823);border:1px solid var(--line);border-radius:16px;padding:18px;min-width:0}.statlabel{color:var(--muted);font-size:12px}.statnum{font-size:29px;font-weight:800;margin-top:5px}.statfoot{font-size:11px;color:#8b9bb0;margin-top:3px}.cols{grid-template-columns:minmax(0,1.45fr) minmax(260px,.8fr)}.sectionhead{display:flex;justify-content:space-between;align-items:center;gap:10px;margin-bottom:15px}.sectionhead h2{font-size:17px;margin:0}.muted{color:var(--muted)}.btn{border:1px solid var(--line);background:#202b3b;color:#edf4ff;padding:10px 14px;border-radius:10px;font-weight:650}.btn.primary{background:var(--accent);color:#111827;border-color:var(--accent)}.btn.small{padding:7px 10px;font-size:12px}.btn.ghost{background:transparent}.actions{display:flex;gap:8px;flex-wrap:wrap}.field{display:flex;flex-direction:column;gap:6px;margin:11px 0}.field label{font-size:12px;color:#aab7c8}.field input,.field select,.field textarea,.search{width:100%;background:#0c121c;border:1px solid #2b394d;border-radius:9px;color:var(--text);padding:11px 12px;outline:none}.field textarea{min-height:100px;resize:vertical}.field input:focus,.field select:focus,.field textarea:focus,.search:focus{border-color:var(--blue)}.tablewrap{overflow:auto}.table{width:100%;border-collapse:collapse;min-width:580px}.table th{text-align:left;color:#7f8da2;font-size:11px;text-transform:uppercase;letter-spacing:.08em;padding:11px 9px;border-bottom:1px solid var(--line)}.table td{padding:13px 9px;border-bottom:1px solid #202b3b;font-size:13px}.table tr:last-child td{border-bottom:0}.tag{display:inline-block;padding:4px 8px;border-radius:20px;background:#243148;color:#b8d0ff;font-size:11px}.tag.green{background:#1d3424;color:#b8f58a}.tag.orange{background:#382b1d;color:#ffd08a}.empty{padding:28px;text-align:center;color:var(--muted);border:1px dashed #344258;border-radius:12px}.page{display:none}.page.active{display:block}.quick{display:grid;grid-template-columns:repeat(2,1fr);gap:10px}.quick button{padding:15px;text-align:left;border:1px solid var(--line);border-radius:12px;background:#111a27;color:var(--text)}.quick b{display:block;margin-bottom:4px}.quick span{font-size:12px;color:var(--muted)}.notice{border:1px solid #48542e;background:#1a2419;border-radius:12px;padding:13px;color:#c9e9a6;font-size:12px;margin-top:15px}.modal{display:none;position:fixed;inset:0;background:#000a;z-index:10;align-items:center;justify-content:center;padding:16px}.modal.show{display:flex}.modalbox{width:min(540px,100%);max-height:90vh;overflow:auto;background:#141d2a;border:1px solid #344258;border-radius:16px;padding:20px}.modalhead{display:flex;justify-content:space-between;align-items:center}.modalhead h2{margin:0;font-size:19px}.x{background:transparent;border:0;color:#fff;font-size:24px}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 12px}.wide{grid-column:1/-1}.project{padding:13px;border:1px solid var(--line);border-radius:12px;margin:10px 0}.project strong{display:block}.project small{color:var(--muted)}.copybox{white-space:pre-wrap;background:#0c121c;border:1px solid var(--line);border-radius:11px;padding:14px;color:#dbe5f4;font-size:13px}.footer{color:#68778c;font-size:11px;margin-top:30px}.mobilebar{display:none}
+@media(max-width:850px){.sidebar{width:68px;padding:18px 8px}.brand{padding:4px 7px 25px}.brand div:last-child,.navlabel,.nav button span:not(.ico),.side-note{display:none}.nav button{justify-content:center;padding:13px 8px}.main{margin-left:68px;width:calc(100% - 68px);padding:22px 16px 45px}.stats{grid-template-columns:repeat(2,1fr)}.cols{grid-template-columns:1fr}}
+@media(max-width:520px){.top{align-items:flex-start;flex-direction:column}.badge{align-self:flex-start}.formgrid{grid-template-columns:1fr}.wide{grid-column:auto}.quick{grid-template-columns:1fr}.statnum{font-size:25px}}
+</style>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+ <div class="brand"><div class="logo">E</div><div><strong>EMMYNOVA</strong><small>DIGITAL HUB · AGENCY OS</small></div></div>
+ <div class="navlabel">WORKSPACE</div>
+ <nav class="nav">
+  <button class="active" data-page="overview"><span class="ico">▦</span><span>Overview</span></button>
+  <button data-page="leads"><span class="ico">⌕</span><span>Business leads</span></button>
+  <button data-page="projects"><span class="ico">▣</span><span>Website projects</span></button>
+  <button data-page="outreach"><span class="ico">✉</span><span>Client outreach</span></button>
+  <button data-page="pipeline"><span class="ico">◷</span><span>Sales pipeline</span></button>
+ </nav>
+ <div class="navlabel">TOOLS</div>
+ <nav class="nav"><button data-page="guide"><span class="ico">ⓘ</span><span>Setup & integrations</span></button></nav>
+ <div class="side-note">Your command centre for finding prospects, preparing website projects and managing client conversations.</div>
+</aside>
+<main class="main">
+ <header class="top"><div><div class="eyebrow">EMMYNOVA DIGITAL HUB</div><h1 id="pagetitle">Agency overview</h1><p class="sub" id="pagesub">Your website agency workspace, all in one place.</p></div><div class="badge">● LOCAL WORKSPACE · MVP</div></header>
+
+<section class="page active" id="overview">
+ <div class="grid stats">
+  <div class="card"><div class="statlabel">Total leads</div><div class="statnum" id="statLeads">0</div><div class="statfoot">Businesses in your list</div></div>
+  <div class="card"><div class="statlabel">Active projects</div><div class="statnum" id="statProjects">0</div><div class="statfoot">Website builds in progress</div></div>
+  <div class="card"><div class="statlabel">Follow-ups due</div><div class="statnum" id="statFollow">0</div><div class="statfoot">Leads marked for follow-up</div></div>
+  <div class="card"><div class="statlabel">Won clients</div><div class="statnum" id="statWon">0</div><div class="statfoot">Deals marked as won</div></div>
+ </div>
+ <div class="grid cols">
+  <div class="card"><div class="sectionhead"><h2>Recent business leads</h2><button class="btn small" onclick="showPage('leads')">View all →</button></div><div id="recentLeads" class="empty">No leads yet. Add your first prospect to get started.</div></div>
+  <div class="card"><div class="sectionhead"><h2>Quick actions</h2></div><div class="quick">
+   <button onclick="openLead()"><b>＋ Add a business lead</b><span>Save a prospect you found.</span></button>
+   <button onclick="showPage('outreach')"><b>✉ Prepare outreach</b><span>Create a professional first message.</span></button>
+   <button onclick="openProject()"><b>▣ Add website project</b><span>Track a demo or client build.</span></button>
+   <button onclick="showPage('pipeline')"><b>◷ Track a deal</b><span>Review your sales stages.</span></button>
+  </div><div class="notice">Important: this first version stores records in this browser on this device. It does not yet connect to Google Maps, email, WhatsApp, Claude or Vercel APIs.</div></div>
+ </div>
+</section>
+
+<section class="page" id="leads">
+ <div class="card"><div class="sectionhead"><div><h2>Business lead finder</h2><div class="muted" style="font-size:12px">Save and qualify prospects discovered through your own research.</div></div><button class="btn primary" onclick="openLead()">＋ Add lead</button></div>
+ <input class="search" id="leadSearch" placeholder="Search business, city, niche or status..." oninput="renderLeads()">
+ <div class="tablewrap" style="margin-top:12px"><table class="table"><thead><tr><th>Business</th><th>Location</th><th>Contact</th><th>Website status</th><th>Stage</th><th></th></tr></thead><tbody id="leadRows"></tbody></table></div><div id="leadEmpty" class="empty" style="display:none">No leads match your search. Add a prospect to begin.</div>
+ </div>
+</section>
+
+<section class="page" id="projects">
+ <div class="card"><div class="sectionhead"><div><h2>Website projects</h2><div class="muted" style="font-size:12px">Track demos, builds and live deployments.</div></div><button class="btn primary" onclick="openProject()">＋ Add project</button></div><div id="projectList"></div></div>
+</section>
+
+<section class="page" id="outreach">
+ <div class="grid cols">
+  <div class="card"><h2 style="margin-top:0">Outreach message builder</h2><p class="muted" style="font-size:13px">Create a personalized message for a prospect. Review all details before sending.</p>
+   <div class="field"><label>Business name</label><input id="msgBusiness" placeholder="e.g. Bright Star Roofing"></div>
+   <div class="field"><label>Your name / agency</label><input id="msgAgency" value="Emmanuel | EMMYNOVA DIGITAL HUB"></div>
+   <div class="field"><label>What did you notice?</label><select id="msgReason"><option> I couldn't find a dedicated website for your business</option><option>Your current website could be improved for mobile visitors</option><option>Your services deserve a clearer online showcase</option></select></div>
+   <div class="field"><label>Demo website link (optional)</label><input id="msgLink" placeholder="https://your-demo.vercel.app"></div>
+   <button class="btn primary" onclick="makeMessage()">Generate message</button>
+  </div>
+  <div class="card"><div class="sectionhead"><h2>Ready-to-review message</h2><button class="btn small" onclick="copyMessage()">Copy</button></div><div id="messageOutput" class="copybox">Your personalized outreach message will appear here.</div><p class="muted" style="font-size:11px">Only contact businesses through channels they publicly provide. Do not assume a phone number has WhatsApp.</p></div>
+ </div>
+</section>
+
+<section class="page" id="pipeline">
+ <div class="card"><div class="sectionhead"><div><h2>Sales pipeline</h2><div class="muted" style="font-size:12px">Update a lead's stage from the Business leads section.</div></div></div><div id="pipelineList"></div></div>
+</section>
+
+<section class="page" id="guide">
+ <div class="grid cols">
+  <div class="card"><h2 style="margin-top:0">Current build status</h2>
+   <div class="project"><strong>Workspace dashboard</strong><small>Ready · Runs in your browser</small></div>
+   <div class="project"><strong>Lead and project records</strong><small>Ready · Saved locally on this device</small></div>
+   <div class="project"><strong>Outreach message builder</strong><small>Ready · Copy and personalize messages</small></div>
+   <div class="project"><strong>Google Maps lead discovery</strong><small>Not connected · Requires an approved data source/API or manual research</small></div>
+   <div class="project"><strong>AI website generation and Vercel deployment</strong><small>Not connected · Next development stage</small></div>
+  </div>
+  <div class="card"><h2 style="margin-top:0">How we'll expand it</h2><ol class="muted" style="padding-left:19px;font-size:13px"><li>Deploy this dashboard to Vercel.</li><li>Connect secure server-side AI and research services.</li><li>Add lead import and qualification.</li><li>Generate tailored website project files.</li><li>Deploy each approved client demo to Vercel.</li><li>Add outreach tracking and client follow-up.</li></ol><div class="notice">Never paste API keys or passwords into this page or public GitHub files. Integrations will use secure environment variables.</div></div>
+ </div>
+</section>
+<div class="footer">© 2026 EMMYNOVA DIGITAL HUB · Agency OS · Version 1.0</div>
+</main></div>
+
+<div class="modal" id="leadModal"><div class="modalbox"><div class="modalhead"><h2>Add business lead</h2><button class="x" onclick="closeModal('leadModal')">×</button></div>
+ <form id="leadForm"><div class="formgrid">
+ <div class="field"><label>Business name *</label><input name="name" required placeholder="Business name"></div>
+ <div class="field"><label>Industry / niche</label><input name="niche" placeholder="Salon, roofing, cleaning..."></div>
+ <div class="field"><label>City / country</label><input name="location" placeholder="Dallas, USA"></div>
+ <div class="field"><label>Phone / public contact</label><input name="contact" placeholder="+1..."></div>
+ <div class="field"><label>Email (if verified)</label><input name="email" type="email" placeholder="hello@business.com"></div>
+ <div class="field"><label>Website status</label><select name="website"><option>No website found</option><option>Website needs improvement</option><option>Has a good website</option><option>Not checked</option></select></div>
+ <div class="field"><label>WhatsApp verification</label><select name="wa"><option>Not verified</option><option>Verified active</option><option>Official click-to-chat link published</option><option>Not on WhatsApp</option></select></div>
+ <div class="field"><label>Sales stage</label><select name="stage"><option>New lead</option><option>Researched</option><option>Demo prepared</option><option>Contacted</option><option>Interested</option><option>Negotiating</option><option>Won</option><option>Lost</option></select></div>
+ <div class="field wide"><label>Google Maps / business listing link</label><input name="maps" placeholder="Paste listing link"></div>
+ <div class="field wide"><label>Research notes</label><textarea name="notes" placeholder="Review score, services, opportunity, source..."></textarea></div>
+ </div><div class="actions"><button class="btn primary" type="submit">Save lead</button><button class="btn ghost" type="button" onclick="closeModal('leadModal')">Cancel</button></div></form>
+ </div></div>
+
+<div class="modal" id="projectModal"><div class="modalbox"><div class="modalhead"><h2>Add website project</h2><button class="x" onclick="closeModal('projectModal')">×</button></div>
+ <form id="projectForm"><div class="field"><label>Project / business name *</label><input name="name" required placeholder="Business website demo"></div><div class="field"><label>Project status</label><select name="status"><option>Planning</option><option>Building</option><option>Ready for review</option><option>Deployed on Vercel</option><option>Delivered to client</option></select></div><div class="field"><label>Demo URL</label><input name="url" placeholder="https://...vercel.app"></div><div class="field"><label>Notes</label><textarea name="notes" placeholder="Services, design direction, next action..."></textarea></div><div class="actions"><button class="btn primary" type="submit">Save project</button><button class="btn ghost" type="button" onclick="closeModal('projectModal')">Cancel</button></div></form>
+ </div></div>
+
+<script>
+const $=s=>document.querySelector(s);
+let leads=JSON.parse(localStorage.getItem('emmy_leads')||'[]');
+let projects=JSON.parse(localStorage.getItem('emmy_projects')||'[]');
+const titles={overview:['Agency overview','Your website agency workspace, all in one place.'],leads:['Business leads','Organize and qualify businesses before you reach out.'],projects:['Website projects','Track demos, client builds and Vercel deployments.'],outreach:['Client outreach','Prepare clear, personalized messages for potential clients.'],pipeline:['Sales pipeline','Keep every prospect moving to the next step.'],guide:['Setup & integrations','See what is ready and what we will connect next.']};
+function save(){localStorage.setItem('emmy_leads',JSON.stringify(leads));localStorage.setItem('emmy_projects',JSON.stringify(projects));renderAll()}
+function showPage(id){document.querySelectorAll('.page').forEach(p=>p.classList.toggle('active',p.id===id));document.querySelectorAll('.nav button').forEach(b=>b.classList.toggle('active',b.dataset.page===id));$('#pagetitle').textContent=titles[id][0];$('#pagesub').textContent=titles[id][1];}
+document.querySelectorAll('.nav button[data-page]').forEach(b=>b.addEventListener('click',()=>showPage(b.dataset.page)));
+function openLead(){ $('#leadModal').classList.add('show') } function openProject(){ $('#projectModal').classList.add('show') } function closeModal(id){$('#'+id).classList.remove('show')}
+$('#leadForm').addEventListener('submit',e=>{e.preventDefault();let d=Object.fromEntries(new FormData(e.target));leads.unshift({...d,id:Date.now(),created:new Date().toLocaleDateString()});e.target.reset();closeModal('leadModal');save()});
+$('#projectForm').addEventListener('submit',e=>{e.preventDefault();let d=Object.fromEntries(new FormData(e.target));projects.unshift({...d,id:Date.now()});e.target.reset();closeModal('projectModal');save()});
+function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+function renderLeads(){let q=($('#leadSearch')?.value||'').toLowerCase();let arr=leads.filter(l=>[l.name,l.niche,l.location,l.stage].join(' ').toLowerCase().includes(q));$('#leadRows').innerHTML=arr.map(l=>`<tr><td><b>${esc(l.name)}</b><br><span class="muted">${esc(l.niche)}</span></td><td>${esc(l.location)}</td><td>${esc(l.email||l.contact||'—')}</td><td><span class="tag">${esc(l.website)}</span><br><small class="muted">${esc(l.wa)}</small></td><td><select aria-label="Update stage" onchange="updateStage(${l.id},this.value)" style="background:#101723;color:#fff;border:1px solid #344258;border-radius:7px;padding:6px">${['New lead','Researched','Demo prepared','Contacted','Interested','Negotiating','Won','Lost'].map(s=>`<option ${l.stage===s?'selected':''}>${s}</option>`).join('')}</select></td><td><button class="btn small ghost" onclick="deleteLead(${l.id})">Delete</button></td></tr>`).join('');$('#leadEmpty').style.display=arr.length?'none':'block'}
+function updateStage(id,s){let l=leads.find(x=>x.id===id);if(l){l.stage=s;save()}}function deleteLead(id){if(confirm('Delete this lead?')){leads=leads.filter(x=>x.id!==id);save()}}
+function renderProjects(){$('#projectList').innerHTML=projects.length?projects.map(p=>`<div class="project"><div class="sectionhead"><div><strong>${esc(p.name)}</strong><small>${esc(p.status)}</small></div><button class="btn small ghost" onclick="deleteProject(${p.id})">Delete</button></div>${p.url?`<a href="${esc(p.url)}" target="_blank" rel="noopener" style="color:#9fc0ff;font-size:12px">Open deployment ↗</a>`:''}<p class="muted" style="font-size:12px;margin-bottom:0">${esc(p.notes)}</p></div>`).join(''):'<div class="empty">No projects yet. Add your first demo or client website.</div>'}
+function deleteProject(id){if(confirm('Delete this project?')){projects=projects.filter(x=>x.id!==id);save()}}
+function renderPipeline(){let stages=['New lead','Researched','Demo prepared','Contacted','Interested','Negotiating','Won','Lost'];$('#pipelineList').innerHTML=stages.map(s=>{let items=leads.filter(l=>l.stage===s);return `<div class="project"><div class="sectionhead"><strong>${s}</strong><span class="tag ${s==='Won'?'green':s==='Interested'?'orange':''}">${items.length}</span></div>${items.length?items.map(l=>`<div style="font-size:13px;padding:5px 0">${esc(l.name)} <span class="muted">· ${esc(l.location)}</span></div>`).join(''):'<small class="muted">No businesses at this stage.</small>'}</div>`}).join('')}
+function renderAll(){$('#statLeads').textContent=leads.length;$('#statProjects').textContent=projects.filter(p=>!['Delivered to client'].includes(p.status)).length;$('#statFollow').textContent=leads.filter(l=>['Contacted','Interested','Negotiating'].includes(l.stage)).length;$('#statWon').textContent=leads.filter(l=>l.stage==='Won').length;let recent=leads.slice(0,5);$('#recentLeads').innerHTML=recent.length?recent.map(l=>`<div class="project"><strong>${esc(l.name)}</strong><small>${esc(l.location)} · ${esc(l.stage)}</small></div>`).join(''):'No leads yet. Add your first prospect to get started.';renderLeads();renderProjects();renderPipeline()}
+function makeMessage(){let b=$('#msgBusiness').value.trim()||'[Business name]',a=$('#msgAgency').value.trim()||'Emmanuel, EMMYNOVA DIGITAL HUB',r=$('#msgReason').value.trim(),link=$('#msgLink').value.trim();$('#messageOutput').textContent=`Hello ${b} team,\n\nMy name is ${a}. I came across your business and noticed that ${r.toLowerCase()}. I create clean, mobile-friendly websites that help businesses present their services professionally and make it easier for potential customers to get in touch.\n\nI have prepared a website concept for you to review${link?' here: '+link:''}. If you are interested, I would be happy to walk you through it and discuss whether it could work for your business.\n\nThank you for your time.\n${a}`}
+async function copyMessage(){try{await navigator.clipboard.writeText($('#messageOutput').textContent);alert('Message copied.')}catch(e){alert('Select and copy the message manually.')}}
+renderAll();
+</script>
+</body></html>
